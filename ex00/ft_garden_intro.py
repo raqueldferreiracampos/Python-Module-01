@@ -13,7 +13,7 @@ def ft_garden_intro(plant: Plant) -> None:
 
 def main() -> None:
     rose = Plant("rose", 25, 30)
-    
+
     print("=== Welcome to My Garden ===")
     ft_garden_intro(rose)
     print()
