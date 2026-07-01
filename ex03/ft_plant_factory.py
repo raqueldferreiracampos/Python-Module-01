@@ -6,7 +6,7 @@ class Plants:
         self._grow = growth
 
     def grow(self) -> None:
-        self._height += self._grow
+        self._height += self._growth
 
     def age(self) -> None:
         self._age += 1
